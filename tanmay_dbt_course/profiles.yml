@@ -1,0 +1,20 @@
+tanmay_dbt_course:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: dbc-71acbd9c-c281.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/043099d36594eca0
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-71acbd9c-c281.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/043099d36594eca0
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
